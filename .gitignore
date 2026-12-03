@@ -1,0 +1,25 @@
+# Build
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.so
+
+# Binarios
+main
+test
+testrandom
+testsolis
+sinecosine
+memetic_sinecosine
+
+# Datos pesados regenerables
+trabajo-final/code/input_data/
+
+# Sistema
+.DS_Store
+*Zone.Identifier
+__pycache__/
